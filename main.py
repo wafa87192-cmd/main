@@ -1,3 +1,12 @@
+#!/usr/bin/env python3
+# ============================================================
+#  main.py — GiveWP + Square Checker (integrated, final)
+#  CHARGE = redirect to receipt only
+#  Square INSUFFICIENT_FUNDS = LIVE
+#  HIT on every CHARGE/LIVE — individual + file
+#  Braintree 3DS: no HIT at all
+# ============================================================
+
 import telebot
 from telebot.async_telebot import AsyncTeleBot
 from telebot import types
