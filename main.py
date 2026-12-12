@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # ============================================================
-#  main.py — GiveWP Square + Braintree 3DS Checker (final)
+#  main.py — GiveWP Square + Braintree 3DS Checker (v2 Final)
 # ============================================================
 
 import telebot
@@ -237,9 +237,7 @@ PREMIUM_EMOJI_IDS = {
     "VIP": "6039601162167000043", "TOOLS": "6026056450223116307",
     "⛔": "6041670868252237690", "⏺": "6026056450223116307", "😬": "6125216237086579378",
     "💸️": "6122682287986317242",
-    # New Emojis from Kovak
     "📋": "5978964719392787593",
-    "💳": "6039865126562045904",
     "🧪": "5967643103996158855",
     "⚠️": "5420323339723881652"
 }
@@ -284,7 +282,7 @@ def banned_guard(message):
         return True
     return False
 
-# ==================== Braintree (New Module) ====================
+# ==================== Braintree ====================
 def bt_lookup_bin(bin_num):
     try:
         r = httpx.get(
@@ -892,6 +890,7 @@ async def format_square_response(card_full, result, taken, username, user_status
 👤 𝗥𝗲𝗾 𝗕𝘆 : @{username} ({user_status})
 - - - - - - - - - - - - - - - - - - - - - -
 🤖 checker v1""")
+
 # ==================== File Processors ====================
 async def process_braintree_file(file_path, chat_id, gateway_name="Braintree 3DS", username="Unknown"):
     user_id = chat_id
